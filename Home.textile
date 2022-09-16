@@ -9,7 +9,7 @@ Um padrão de projeto, por sua vez, é uma solução genérica para problemas qu
 
 Primeiramente deve-se entender o que é engenharia. Uma definição do dicionário de engenharia é: "Aplicação de métodos científicos ou empíricos à utilização dos recursos da natureza em benefício do ser humano", mas pode ser resumido como a arte de encontrar soluções práticas para problemas complicados. A engenharia civil acha soluções baratas para aplicar o projeto proposto pelo arquiteto; o Engenheiro Aeronáutico projeta aviões e soluciona problemas em aplicações específicas do modelo; a Engenharia de Software, por sua vez, corresponde à aplicação de recursos de software de maneira eficaz e simples para problemas diários do dia-a-dia de um cliente.
 
-# O que são padrões de projeto na engenharia de Software
+#3 O que são padrões de projeto na engenharia de Software
 
 Os padrões de projeto ajudam a focar um problema ou tópico orientado a objetos, identificando as classes, instâncias participantes, seus papéis e colaborações, distribuições de responsabilidade. Padrões de projeto são descrições de objetos e classes comunicantes  que precisam ser personalizadas para resolver um problema geral de projeto num contexto particular.
 
