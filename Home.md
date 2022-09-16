@@ -1,6 +1,6 @@
 Projeto Sistema para gerenciamento de pizzaria - TURMA:371-I ; IMPERATRIZ-MA 2020.
 
-# introdução
+# Introdução
 
 A disciplina tem como objetivo principal explicar de forma prática os conceitos e aplicações de padrões de projeto.
 Um padrão de projeto, por sua vez, é uma solução genérica para problemas que ocorrem com frequência durante a codificação de um projeto.
